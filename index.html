@@ -1,0 +1,98 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#fff0f4">
+<title>For Tiya ♡</title>
+<style>
+:root{--pink:#f8dce5;--rose:#b65f7b;--deep:#80445b;--cream:#fffaf8;--gold:#c69b55}
+*{box-sizing:border-box} html{scroll-behavior:smooth}
+body{margin:0;background:var(--cream);color:var(--deep);font-family:Georgia,'Times New Roman',serif}
+button{font:inherit;cursor:pointer}
+.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:28px 18px;position:relative;overflow:hidden;background:radial-gradient(circle at 20% 20%,#fff 0 8%,transparent 35%),linear-gradient(145deg,#fff4f6,#f8dce5)}
+.hero:before,.hero:after{content:"✿";position:absolute;color:#d995aa;opacity:.3;font-size:100px;animation:drift 8s ease-in-out infinite}
+.hero:before{top:8%;left:6%}.hero:after{right:5%;bottom:8%;animation-delay:-4s}
+@keyframes drift{50%{transform:translateY(-18px) rotate(18deg)}}
+.envelope{max-width:620px;width:100%;background:#fffaf8eF;border:1px solid #f1d5de;border-radius:28px;padding:clamp(28px,7vw,58px) 22px;box-shadow:0 18px 55px #9b52651c;position:relative;z-index:1}
+.kicker{letter-spacing:.22em;text-transform:uppercase;font:11px Arial,sans-serif;color:#b7798d}
+h1{font-size:clamp(42px,10vw,76px);font-weight:normal;line-height:1.02;margin:18px 0;color:var(--deep)}
+.hero p{font-size:clamp(17px,4vw,21px);line-height:1.7;max-width:470px;margin:0 auto 26px}
+.primary{border:0;background:var(--rose);color:white;border-radius:999px;padding:14px 25px;box-shadow:0 8px 18px #b65f7b33}
+.primary:hover{transform:translateY(-2px)}
+main{max-width:850px;margin:auto;padding:30px 18px 80px}
+section{padding:62px 0;border-bottom:1px solid #f1dfe4;text-align:center}
+.eyebrow{font:11px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#bd8295}
+h2{font-size:clamp(30px,7vw,43px);font-weight:normal;margin:12px 0 18px}
+.copy{font-size:18px;line-height:1.85;max-width:650px;margin:0 auto}
+.flower{font-size:45px;margin:8px}
+.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:26px}
+.photo{background:white;padding:10px 10px 28px;box-shadow:0 8px 25px #81475b14;transform:rotate(-1deg)}
+.photo:nth-child(even){transform:rotate(1.5deg)}
+.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;background:#f8e4ea;display:block}
+.photo span{display:block;padding-top:10px;font-size:14px;color:#98677a}
+.placeholder{display:grid;place-items:center;color:#a66f82;font:13px Arial,sans-serif;text-align:center;padding:12px}
+.reasons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:25px auto 0;max-width:650px}
+.reason{background:#fff;border:1px solid #f3dfe5;border-radius:18px;padding:20px 12px;font-size:17px}
+.letter{background:linear-gradient(145deg,#fff,#fff2f5);border:1px solid #f1d5de;border-radius:24px;padding:clamp(24px,6vw,44px);text-align:left;line-height:1.9;font-size:18px;box-shadow:0 12px 35px #9b526512}
+.signature{font-style:italic;color:#a45e77;font-size:23px}
+footer{text-align:center;padding:30px 15px 50px;color:#b17b8d;font-size:13px}
+.hidden{display:none!important}
+@media(max-width:520px){.gallery,.reasons{grid-template-columns:1fr 1fr}.photo{padding:7px 7px 20px}.photo span{font-size:12px}}
+</style>
+</head>
+<body>
+<header class="hero" id="top">
+  <div class="envelope">
+    <div class="kicker">a little something, made with love</div>
+    <div class="flower">🌷</div>
+    <h1>For My Tiya</h1>
+    <p>I know I can't change the past, but I hope I can show you a better tomorrow. This little world is for you, Tiya. ♡</p>
+    <button class="primary" onclick="document.getElementById('memories').scrollIntoView({behavior:'smooth'})">Open your little world ♡</button>
+  </div>
+</header>
+<main>
+<section id="memories">
+  <div class="eyebrow">chapter one</div><h2>Our little memories</h2>
+  <p class="copy">A few moments, a thousand feelings. These spaces are waiting for the memories that mean the most to us.</p>
+  <div class="gallery">
+    <div class="photo"><div class="placeholder"><img src="photos/photo1.jpg" alt="Our memory one" onerror="this.style.display='none';this.parentElement.innerHTML='♡<br>Our favourite photo goes here'"></div><span>One of my favourite moments</span></div>
+    <div class="photo"><div class="placeholder"><img src="photos/photo2.jpg" alt="Our memory two" onerror="this.style.display='none';this.parentElement.innerHTML='♡<br>A little moment I treasure'"></div><span>A moment I treasure</span></div>
+    <div class="photo"><div class="placeholder"><img src="photos/photo3.jpg" alt="Our memory three" onerror="this.style.display='none';this.parentElement.innerHTML='♡<br>One that makes me smile'"></div><span>Still makes me smile</span></div>
+    <div class="photo"><div class="placeholder"><img src="photos/photo4.jpg" alt="Our memory four" onerror="this.style.display='none';this.parentElement.innerHTML='♡<br>More memories soon'"></div><span>And many more to come</span></div>
+  </div>
+</section>
+<section>
+  <div class="eyebrow">chapter two</div><h2>A bouquet for you</h2>
+  <div class="flower">🌸 💐 🌷</div>
+  <p class="copy">If I could, I'd hand you a fresh bouquet every day. For now, here's a little digital garden, with all the care I wish I could fit into every flower.</p>
+</section>
+<section>
+  <div class="eyebrow">chapter three</div><h2>Little things I love about you</h2>
+  <div class="reasons">
+    <div class="reason">♡ Your smile</div><div class="reason">♡ Your kind heart</div>
+    <div class="reason">♡ The way you care</div><div class="reason">♡ Simply being you</div>
+  </div>
+  <p class="copy" style="margin-top:20px;font-size:14px">You can replace these with your own specific memories and reasons.</p>
+</section>
+<section>
+  <div class="eyebrow">chapter four</div><h2>What I want you to know</h2>
+  <div class="letter">
+    Tiya,<br><br>
+    I know that love isn't just about saying the right words or making beautiful gestures. It's also about the choices we make, the honesty we show, and the way we treat each other every day.<br><br>
+    I'm sorry for the ways I've hurt you. I take responsibility for my actions, and I understand that rebuilding trust takes time. I don't expect a website, a gift, or a promise to erase what happened.<br><br>
+    I love you, and I want to keep learning how to love you better. I want to appreciate you, listen to you, and show you through consistent actions that your feelings matter. I hope we can make more happy memories together, at a pace that feels right for both of us.<br><br>
+    Whatever you need to feel safe and respected, I want to hear it. You deserve patience, honesty and care — not pressure.<br><br>
+    <span class="signature">With love, always ♡</span>
+  </div>
+</section>
+<section>
+  <div class="eyebrow">one last thing</div><h2>Our next chapter</h2>
+  <p class="copy">I can't promise that everything will always be perfect. I can promise to keep choosing honesty, patience and effort — one day at a time.</p>
+  <div class="flower">🤍</div>
+  <p class="copy">Thank you for being you, Tiya.</p>
+</section>
+</main>
+<footer>Made with love, just for Tiya ♡</footer>
+</body>
+</html>
