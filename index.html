@@ -1,98 +1,420 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<meta name="theme-color" content="#fff0f4">
-<title>For Tiya ♡</title>
-<style>
-:root{--pink:#f8dce5;--rose:#b65f7b;--deep:#80445b;--cream:#fffaf8;--gold:#c69b55}
-*{box-sizing:border-box} html{scroll-behavior:smooth}
-body{margin:0;background:var(--cream);color:var(--deep);font-family:Georgia,'Times New Roman',serif}
-button{font:inherit;cursor:pointer}
-.hero{min-height:100svh;display:grid;place-items:center;text-align:center;padding:28px 18px;position:relative;overflow:hidden;background:radial-gradient(circle at 20% 20%,#fff 0 8%,transparent 35%),linear-gradient(145deg,#fff4f6,#f8dce5)}
-.hero:before,.hero:after{content:"✿";position:absolute;color:#d995aa;opacity:.3;font-size:100px;animation:drift 8s ease-in-out infinite}
-.hero:before{top:8%;left:6%}.hero:after{right:5%;bottom:8%;animation-delay:-4s}
-@keyframes drift{50%{transform:translateY(-18px) rotate(18deg)}}
-.envelope{max-width:620px;width:100%;background:#fffaf8eF;border:1px solid #f1d5de;border-radius:28px;padding:clamp(28px,7vw,58px) 22px;box-shadow:0 18px 55px #9b52651c;position:relative;z-index:1}
-.kicker{letter-spacing:.22em;text-transform:uppercase;font:11px Arial,sans-serif;color:#b7798d}
-h1{font-size:clamp(42px,10vw,76px);font-weight:normal;line-height:1.02;margin:18px 0;color:var(--deep)}
-.hero p{font-size:clamp(17px,4vw,21px);line-height:1.7;max-width:470px;margin:0 auto 26px}
-.primary{border:0;background:var(--rose);color:white;border-radius:999px;padding:14px 25px;box-shadow:0 8px 18px #b65f7b33}
-.primary:hover{transform:translateY(-2px)}
-main{max-width:850px;margin:auto;padding:30px 18px 80px}
-section{padding:62px 0;border-bottom:1px solid #f1dfe4;text-align:center}
-.eyebrow{font:11px Arial,sans-serif;letter-spacing:.2em;text-transform:uppercase;color:#bd8295}
-h2{font-size:clamp(30px,7vw,43px);font-weight:normal;margin:12px 0 18px}
-.copy{font-size:18px;line-height:1.85;max-width:650px;margin:0 auto}
-.flower{font-size:45px;margin:8px}
-.gallery{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:26px}
-.photo{background:white;padding:10px 10px 28px;box-shadow:0 8px 25px #81475b14;transform:rotate(-1deg)}
-.photo:nth-child(even){transform:rotate(1.5deg)}
-.photo img{width:100%;aspect-ratio:4/5;object-fit:cover;background:#f8e4ea;display:block}
-.photo span{display:block;padding-top:10px;font-size:14px;color:#98677a}
-.placeholder{display:grid;place-items:center;color:#a66f82;font:13px Arial,sans-serif;text-align:center;padding:12px}
-.reasons{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:12px;margin:25px auto 0;max-width:650px}
-.reason{background:#fff;border:1px solid #f3dfe5;border-radius:18px;padding:20px 12px;font-size:17px}
-.letter{background:linear-gradient(145deg,#fff,#fff2f5);border:1px solid #f1d5de;border-radius:24px;padding:clamp(24px,6vw,44px);text-align:left;line-height:1.9;font-size:18px;box-shadow:0 12px 35px #9b526512}
-.signature{font-style:italic;color:#a45e77;font-size:23px}
-footer{text-align:center;padding:30px 15px 50px;color:#b17b8d;font-size:13px}
-.hidden{display:none!important}
-@media(max-width:520px){.gallery,.reasons{grid-template-columns:1fr 1fr}.photo{padding:7px 7px 20px}.photo span{font-size:12px}}
-</style>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>For My Tiya ♡</title>
+  <meta name="theme-color" content="#fff0f5">
+  <style>
+    :root {
+      --pink: #e98cae;
+      --deep: #a94f73;
+      --soft: #fff0f5;
+      --cream: #fffaf7;
+      --text: #674653;
+    }
+
+    * { box-sizing: border-box; }
+
+    html { scroll-behavior: smooth; }
+
+    body {
+      margin: 0;
+      color: var(--text);
+      font-family: Georgia, "Times New Roman", serif;
+      background: linear-gradient(180deg, #fff4f7, #fffaf7 55%, #ffeef4);
+      overflow-x: hidden;
+    }
+
+    button { font: inherit; }
+
+    .petal {
+      position: fixed;
+      top: -35px;
+      z-index: 20;
+      pointer-events: none;
+      animation: fall linear forwards;
+      opacity: .8;
+    }
+
+    @keyframes fall {
+      to { transform: translateY(110vh) rotate(540deg); opacity: .1; }
+    }
+
+    .hero {
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+      justify-content: center;
+      align-items: center;
+      text-align: center;
+      padding: 35px 20px;
+      background:
+        radial-gradient(ellipse at top, rgba(255,255,255,.85), transparent 60%),
+        linear-gradient(145deg, #ffe3ed, #fff7f5 65%, #fce5ed);
+      position: relative;
+    }
+
+    .hero .tiny { letter-spacing: 4px; text-transform: uppercase; font-size: 11px; color: #b56e88; }
+    h1 { font-size: clamp(3rem, 9vw, 6rem); color: var(--deep); margin: 18px 0; font-weight: normal; }
+    .hero p { max-width: 560px; line-height: 1.9; font-size: 17px; }
+    .flower-mark { font-size: 44px; margin-bottom: 5px; }
+
+    .main-button, .music-button {
+      border: 0;
+      border-radius: 30px;
+      padding: 14px 25px;
+      background: var(--deep);
+      color: white;
+      cursor: pointer;
+      box-shadow: 0 8px 22px #b45e7b33;
+      transition: transform .2s, background .2s;
+    }
+
+    .main-button:hover, .music-button:hover { transform: translateY(-3px); background: #853c5b; }
+
+    section { padding: 75px 20px; }
+    .section-inner { max-width: 950px; margin: auto; text-align: center; }
+    .eyebrow { color: #bd7891; text-transform: uppercase; letter-spacing: 3px; font-size: 11px; }
+    h2 { font-size: clamp(2rem, 5vw, 3rem); color: var(--deep); font-weight: normal; margin: 12px 0 18px; }
+    .intro { max-width: 650px; line-height: 1.9; margin: 0 auto 30px; }
+
+    .letter-section { background: rgba(255,255,255,.55); }
+    .envelope-wrap { margin: 35px auto 10px; max-width: 420px; }
+    .envelope {
+      position: relative;
+      width: min(100%, 340px);
+      height: 210px;
+      margin: auto;
+      background: #eaa4bb;
+      border-radius: 5px;
+      cursor: pointer;
+      box-shadow: 0 14px 30px #a94f7322;
+      display: grid;
+      place-items: center;
+      transition: transform .25s;
+    }
+    .envelope:hover { transform: translateY(-5px); }
+    .envelope:before {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: #f4bfd0;
+      clip-path: polygon(0 0, 50% 58%, 100% 0);
+      transform-origin: top;
+      transition: transform .5s;
+      z-index: 2;
+    }
+    .envelope:after {
+      content: "";
+      position: absolute;
+      inset: 0;
+      background: #d986a5;
+      clip-path: polygon(0 100%, 50% 48%, 100% 100%);
+      z-index: 1;
+    }
+    .envelope.open:before { transform: rotateX(180deg); }
+    .seal {
+      position: relative;
+      z-index: 3;
+      width: 48px;
+      height: 48px;
+      border-radius: 50%;
+      background: #fff3f6;
+      color: #a94f73;
+      display: grid;
+      place-items: center;
+      font-size: 23px;
+      box-shadow: 0 3px 8px #78334b33;
+    }
+    .tap-note { font-size: 14px; color: #a66a82; margin-top: 15px; }
+
+    .letter-modal {
+      display: none;
+      position: fixed;
+      inset: 0;
+      z-index: 50;
+      background: #3e1d2dcc;
+      padding: 18px;
+      align-items: center;
+      justify-content: center;
+    }
+    .letter-modal.show { display: flex; }
+    .letter-paper {
+      width: min(100%, 600px);
+      max-height: 85vh;
+      overflow-y: auto;
+      background: #fffaf3;
+      border-radius: 12px;
+      padding: clamp(25px, 6vw, 48px);
+      box-shadow: 0 20px 60px #0003;
+      line-height: 1.95;
+      text-align: left;
+      animation: appear .35s ease;
+    }
+    @keyframes appear { from { opacity: 0; transform: translateY(15px); } to { opacity: 1; transform: translateY(0); } }
+    .letter-paper h3 { text-align: center; color: var(--deep); font-size: 27px; font-weight: normal; }
+    .close-letter { display: block; margin: 25px auto 0; border: 1px solid #d99ab0; color: var(--deep); background: transparent; padding: 10px 20px; border-radius: 25px; cursor: pointer; }
+
+    .gallery { display: grid; grid-template-columns: repeat(2, 1fr); gap: 18px; margin-top: 35px; }
+    .photo {
+      min-height: 230px;
+      border: 7px solid white;
+      border-radius: 5px;
+      background: linear-gradient(145deg, #f9dce6, #fff2f4);
+      box-shadow: 0 8px 22px #a94f731c;
+      overflow: hidden;
+      position: relative;
+    }
+    .photo img { display: block; width: 100%; height: 260px; object-fit: cover; }
+    .photo-placeholder { min-height: 230px; display: flex; flex-direction: column; justify-content: center; align-items: center; color: #b77891; padding: 15px; }
+    .photo-placeholder span { font-size: 35px; margin-bottom: 10px; }
+    .photo-placeholder small { font-size: 13px; }
+
+    .bouquet-section { background: linear-gradient(135deg, #fff2f6, #fffaf7); }
+    .bouquet { font-size: clamp(4rem, 14vw, 7rem); letter-spacing: -12px; margin: 25px 0; }
+    .animal-row { display: flex; justify-content: center; gap: 20px; flex-wrap: wrap; margin: 30px 0; }
+    .animal {
+      width: 110px; height: 110px; border-radius: 50%;
+      display: grid; place-items: center; font-size: 48px;
+      background: white; box-shadow: 0 7px 20px #a94f7318;
+    }
+    .love-list { display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px; max-width: 700px; margin: 30px auto 0; }
+    .love-item { background: #fff; padding: 18px 12px; border-radius: 12px; box-shadow: 0 5px 18px #a94f7310; }
+    .music-card { max-width: 550px; margin: 30px auto 0; background: white; border-radius: 18px; padding: 28px; box-shadow: 0 10px 30px #a94f7318; }
+    .music-art { width: 120px; height: 120px; border-radius: 16px; margin: 0 auto 18px; display: grid; place-items: center; background: linear-gradient(135deg, #f3b9cc, #ffe9ef); font-size: 50px; }
+    .music-card h3 { color: var(--deep); font-weight: normal; margin-bottom: 5px; }
+    .music-card p { font-size: 14px; color: #9b7180; }
+    .video-wrap { display: none; margin-top: 20px; }
+    .video-wrap.show { display: block; }
+    .video-wrap iframe { width: 100%; aspect-ratio: 16 / 9; border: 0; border-radius: 12px; }
+
+    .final-section { background: #f9e2eb; }
+    .final-note { font-size: clamp(1.2rem, 4vw, 1.7rem); line-height: 1.8; max-width: 700px; margin: auto; }
+    footer { text-align: center; padding: 28px 15px; color: #ad7890; font-size: 13px; }
+
+    @media (max-width: 600px) {
+      .gallery { grid-template-columns: 1fr; }
+      .photo img { height: 280px; }
+      .love-list { grid-template-columns: 1fr; }
+      section { padding: 60px 18px; }
+    }
+  </style>
 </head>
+
 <body>
-<header class="hero" id="top">
-  <div class="envelope">
-    <div class="kicker">a little something, made with love</div>
-    <div class="flower">🌷</div>
+  <header class="hero">
+    <div class="flower-mark">🌷</div>
+    <div class="tiny">A little place made with love</div>
     <h1>For My Tiya</h1>
-    <p>I know I can't change the past, but I hope I can show you a better tomorrow. This little world is for you, Tiya. ♡</p>
-    <button class="primary" onclick="document.getElementById('memories').scrollIntoView({behavior:'smooth'})">Open your little world ♡</button>
+    <p>
+      I made this little world for you. A place filled with flowers,
+      memories, and words I sometimes struggle to say out loud.
+      I hope it makes you smile. ♡
+    </p>
+    <button class="main-button" onclick="document.getElementById('letter-section').scrollIntoView({behavior:'smooth'})">
+      Open your little world ♡
+    </button>
+    <p style="font-size:13px;color:#b77b91;margin-top:35px;">Made with love, just for you</p>
+  </header>
+
+  <main>
+    <section class="letter-section" id="letter-section">
+      <div class="section-inner">
+        <div class="eyebrow">A letter from my heart</div>
+        <h2>Something I want you to read</h2>
+        <p class="intro">There are things I want to tell you properly, without rushing and without making excuses.</p>
+
+        <div class="envelope-wrap">
+          <div class="envelope" id="envelope" onclick="openLetter()" role="button" tabindex="0" aria-label="Open the love letter">
+            <div class="seal">♡</div>
+          </div>
+          <div class="tap-note">Tap the envelope to open your letter 💌</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-inner">
+        <div class="eyebrow">Little moments, big memories</div>
+        <h2>Our memory gallery</h2>
+        <p class="intro">A few spaces for the moments I never want to forget. I'll add our real photos here.</p>
+        <div class="gallery">
+          <div class="photo">
+            <img src="photos/photo1.jpg" alt="Our first memory" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="photo-placeholder" style="display:none"><span>📷</span><small>Add your first photo as photos/photo1.jpg</small></div>
+          </div>
+          <div class="photo">
+            <img src="photos/photo2.jpg" alt="A favourite memory" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="photo-placeholder" style="display:none"><span>🌸</span><small>Add your second photo as photos/photo2.jpg</small></div>
+          </div>
+          <div class="photo">
+            <img src="photos/photo3.jpg" alt="A happy day together" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="photo-placeholder" style="display:none"><span>💗</span><small>Add your third photo as photos/photo3.jpg</small></div>
+          </div>
+          <div class="photo">
+            <img src="photos/photo4.jpg" alt="A memory to keep" onerror="this.style.display='none';this.nextElementSibling.style.display='flex'">
+            <div class="photo-placeholder" style="display:none"><span>🦋</span><small>Add your fourth photo as photos/photo4.jpg</small></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="bouquet-section">
+      <div class="section-inner">
+        <div class="eyebrow">A little something for you</div>
+        <h2>Flowers that never fade</h2>
+        <div class="bouquet">💐🌷🌹</div>
+        <p class="intro">
+          I know how much you love handcrafted flowers. If I could,
+          I'd make you a whole garden, one flower at a time.
+          Until then, here's a little virtual bouquet. ♡
+        </p>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-inner">
+        <div class="eyebrow">A corner for the animal lover</div>
+        <h2>Just a little bit of cuteness</h2>
+        <p class="intro">Because the world is a little softer with animals in it.</p>
+        <div class="animal-row">
+          <div class="animal">🐱</div>
+          <div class="animal">🐰</div>
+          <div class="animal">🐻</div>
+          <div class="animal">🐾</div>
+        </div>
+        <p>Sending you tiny paws and the biggest hugs. 🐾</p>
+      </div>
+    </section>
+
+    <section style="background:rgba(255,255,255,.55)">
+      <div class="section-inner">
+        <div class="eyebrow">The little things</div>
+        <h2>Things I adore about you</h2>
+        <div class="love-list">
+          <div class="love-item">🌷 Your love for flowers</div>
+          <div class="love-item">🐾 Your soft spot for animals</div>
+          <div class="love-item">✨ The little things that make you, you</div>
+          <div class="love-item">💗 The memories we've made together</div>
+        </div>
+      </div>
+    </section>
+
+    <section>
+      <div class="section-inner">
+        <div class="eyebrow">A song for you</div>
+        <h2>Our little soundtrack</h2>
+        <div class="music-card">
+          <div class="music-art">🎧🌷</div>
+          <h3>She Will Be Loved</h3>
+          <p>Maroon 5 · A song I chose for you</p>
+          <button class="music-button" onclick="toggleMusic()">▶ Play our song</button>
+          <div class="video-wrap" id="video-wrap">
+            <iframe
+              src="https://www.youtube-nocookie.com/embed/nIjVuRTm-dc"
+              title="Maroon 5 - She Will Be Loved official music video"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+              referrerpolicy="strict-origin-when-cross-origin"
+              allowfullscreen>
+            </iframe>
+          </div>
+          <p style="margin-top:15px;">Press play above and let the song play while you explore. ♡</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="final-section">
+      <div class="section-inner">
+        <div class="eyebrow">One last thing</div>
+        <h2>For whatever comes next</h2>
+        <p class="final-note">
+          I know love isn't only about beautiful words or pretty promises.
+          It's about patience, honesty, consistency, and the little things
+          we choose to do every day. I can't change yesterday, but I can
+          take responsibility for my actions and work on being better.
+          You deserve to feel respected, safe, and genuinely loved.
+          Thank you for being you, Tiya. ♡
+        </p>
+        <p style="margin-top:28px;color:#a94f73;font-size:20px;">With love, always. 💗</p>
+      </div>
+    </section>
+  </main>
+
+  <footer>Made with ♡ for Tiya · A little world just for you</footer>
+
+  <div class="letter-modal" id="letter-modal" onclick="closeLetterOutside(event)">
+    <div class="letter-paper">
+      <h3>Dear Tiya, ♡</h3>
+      <p>
+        I want to start by saying that I'm sorry. I know I've hurt you,
+        and I know that saying sorry doesn't undo what happened.
+        I take responsibility for my choices, and I won't make excuses
+        for them.
+      </p>
+      <p>
+        I understand that trust isn't something I can ask you to give me
+        just because I want it back. It's something I have to earn through
+        my actions, my honesty, and my consistency over time.
+      </p>
+      <p>
+        I love you, and I don't want to take your feelings or your patience
+        for granted. I want to listen better, understand you more, and show
+        you through the way I treat you that I'm serious about changing.
+      </p>
+      <p>
+        I'm not asking you to forget what happened or to decide anything
+        before you're ready. I just hope you'll let my actions speak
+        louder than my promises. Whatever we work through, I want it to
+        be with honesty and respect.
+      </p>
+      <p>
+        Thank you for the memories, the little moments, and for being
+        someone who means so much to me.
+      </p>
+      <p style="text-align:right;color:#a94f73;">With all my heart,<br>Your person ♡</p>
+      <button class="close-letter" onclick="closeLetter()">Close letter</button>
+    </div>
   </div>
-</header>
-<main>
-<section id="memories">
-  <div class="eyebrow">chapter one</div><h2>Our little memories</h2>
-  <p class="copy">A few moments, a thousand feelings. These spaces are waiting for the memories that mean the most to us.</p>
-  <div class="gallery">
-    <div class="photo"><div class="placeholder"><img src="photos/photo1.jpg" alt="Our memory one" onerror="this.style.display='none';this.parentElement.innerHTML='♡<br>Our favourite photo goes here'"></div><span>One of my favourite moments</span></div>
-    <div class="photo"><div class="placeholder"><img src="photos/photo2.jpg" alt="Our memory two" onerror="this.style.display='none';this.parentElement.innerHTML='♡<br>A little moment I treasure'"></div><span>A moment I treasure</span></div>
-    <div class="photo"><div class="placeholder"><img src="photos/photo3.jpg" alt="Our memory three" onerror="this.style.display='none';this.parentElement.innerHTML='♡<br>One that makes me smile'"></div><span>Still makes me smile</span></div>
-    <div class="photo"><div class="placeholder"><img src="photos/photo4.jpg" alt="Our memory four" onerror="this.style.display='none';this.parentElement.innerHTML='♡<br>More memories soon'"></div><span>And many more to come</span></div>
-  </div>
-</section>
-<section>
-  <div class="eyebrow">chapter two</div><h2>A bouquet for you</h2>
-  <div class="flower">🌸 💐 🌷</div>
-  <p class="copy">If I could, I'd hand you a fresh bouquet every day. For now, here's a little digital garden, with all the care I wish I could fit into every flower.</p>
-</section>
-<section>
-  <div class="eyebrow">chapter three</div><h2>Little things I love about you</h2>
-  <div class="reasons">
-    <div class="reason">♡ Your smile</div><div class="reason">♡ Your kind heart</div>
-    <div class="reason">♡ The way you care</div><div class="reason">♡ Simply being you</div>
-  </div>
-  <p class="copy" style="margin-top:20px;font-size:14px">You can replace these with your own specific memories and reasons.</p>
-</section>
-<section>
-  <div class="eyebrow">chapter four</div><h2>What I want you to know</h2>
-  <div class="letter">
-    Tiya,<br><br>
-    I know that love isn't just about saying the right words or making beautiful gestures. It's also about the choices we make, the honesty we show, and the way we treat each other every day.<br><br>
-    I'm sorry for the ways I've hurt you. I take responsibility for my actions, and I understand that rebuilding trust takes time. I don't expect a website, a gift, or a promise to erase what happened.<br><br>
-    I love you, and I want to keep learning how to love you better. I want to appreciate you, listen to you, and show you through consistent actions that your feelings matter. I hope we can make more happy memories together, at a pace that feels right for both of us.<br><br>
-    Whatever you need to feel safe and respected, I want to hear it. You deserve patience, honesty and care — not pressure.<br><br>
-    <span class="signature">With love, always ♡</span>
-  </div>
-</section>
-<section>
-  <div class="eyebrow">one last thing</div><h2>Our next chapter</h2>
-  <p class="copy">I can't promise that everything will always be perfect. I can promise to keep choosing honesty, patience and effort — one day at a time.</p>
-  <div class="flower">🤍</div>
-  <p class="copy">Thank you for being you, Tiya.</p>
-</section>
-</main>
-<footer>Made with love, just for Tiya ♡</footer>
+
+  <script>
+    function openLetter() {
+      document.getElementById("envelope").classList.add("open");
+      document.getElementById("letter-modal").classList.add("show");
+    }
+
+    function closeLetter() {
+      document.getElementById("letter-modal").classList.remove("show");
+      document.getElementById("envelope").classList.remove("open");
+    }
+
+    function closeLetterOutside(event) {
+      if (event.target.id === "letter-modal") closeLetter();
+    }
+
+    function toggleMusic() {
+      const player = document.getElementById("video-wrap");
+      const button = document.querySelector(".music-button");
+      player.classList.toggle("show");
+      button.textContent = player.classList.contains("show")
+        ? "♪ Song player opened"
+        : "▶ Play our song";
+    }
+
+    const petals = ["🌸", "🌷", "💮", "🌺"];
+    function makePetal() {
+      const petal = document.createElement("div");
+      petal.className = "petal";
+      petal.textContent = petals[Math.floor(Math.random() * petals.length)];
+      petal.style.left = Math.random() * 100 + "vw";
+      petal.style.fontSize = (12 + Math.random() * 14) + "px";
+      const duration = 7 + Math.random() * 7;
+      petal.style.animationDuration = duration + "s";
+      document.body.appendChild(petal);
+      setTimeout(() => petal.remove(), duration * 1000);
+    }
+
+    setInterval(makePetal, 650);
+  </script>
 </body>
 </html>
